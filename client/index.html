@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Interactive Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="nameDiv">
+        <h2>Welcome to Chat</h2>
+        <input id="name" placeholder="Enter your name" />
+        <button onclick="setName()">Join Chat</button>
+    </div>
+
+    <div id="chatDiv" style="display:none;">
+        <input id="msg" placeholder="Type message..." onkeydown="if(event.key==='Enter'){sendMsg();}" />
+        <button onclick="sendMsg()">Send</button>
+        <ul id="chat"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
